@@ -4,5 +4,5 @@ Welcome to the scalapractice wiki!
 # Arrays
 [Print distinct elements given integer array](https://www.geeksforgeeks.org/print-distinct-elements-given-integer-array/)
 
-[scala solution](src/main/scala/com/scalapractice/gfg/array/Print_Distinct_Elements_Of_Array.scala)
+* [scala solution](src/main/scala/com/scalapractice/gfg/array/Print_Distinct_Elements_Of_Array.scala)
 
