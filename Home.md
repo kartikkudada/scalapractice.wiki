@@ -10,5 +10,8 @@ Welcome to the scalapractice wiki!
 # Searching
 
 1. Linear Search Algorithm
+   * Solution  
+     a. [Iterative method](src/main/scala/com/scalapractice/searching/LinearSearchDemo.scala)
+     b. [recurssive method](src/main/scala/com/scalapractice/searching/LinearSearchDemo.scala)
    
   
