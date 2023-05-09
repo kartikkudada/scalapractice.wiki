@@ -21,3 +21,7 @@ Welcome to the scalapractice wiki!
    
 
 # Sorting  
+1. Selection Sort Algorithm
+    * [Ascending Order](https://github.com/kartikkudada/scalapractice/blob/3146ecab0ea326c77eb3194675c8f49c190ccb39/src/main/scala/com/scalapractice/sorting/SelectionSortDemo.scala)
+    * [Descending Order ](https://github.com/kartikkudada/scalapractice/blob/3146ecab0ea326c77eb3194675c8f49c190ccb39/src/main/scala/com/scalapractice/sorting/SelectionSortDemo.scala)
+   
